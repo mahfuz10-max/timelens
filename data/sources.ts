@@ -1,0 +1,21 @@
+import type { Source } from '@/types'
+export const sources: Source[] = [
+  ['commons', 'Wikimedia Commons', 'https://commons.wikimedia.org/'],
+  ['wikidata', 'Wikidata', 'https://www.wikidata.org/'],
+  ['internet', 'Internet Archive', 'https://archive.org/'],
+  ['fb-photo', 'Bangladesh Old Photo Archive · Facebook', 'https://www.facebook.com/bd.old.photo.archive/'],
+  ['bl', 'British Library Archives', 'https://searcharchives.bl.uk/'],
+  ['drik', 'Drik Images', 'https://www.drik.net/'],
+  ['uwm', 'UWM Digital Collections', 'https://collections.lib.uwm.edu/'],
+  ['war', 'Muktijuddho e-Archive', 'https://liberationwarbangladesh.org/'],
+  ['smu', 'SMU Digital Collections', 'https://digitalcollections.smu.edu/'],
+  ['pathe', 'British Pathé', 'https://www.britishpathe.com/'],
+  ['bfa', 'Bangladesh Film Archive', 'https://bfa.gov.bd/'],
+  ['ap', 'AP Archive', 'https://www.aparchive.com/'],
+  ['reuters', 'Reuters Connect', 'https://www.reutersconnect.com/'],
+  ['bbc', 'BBC Archive', 'https://www.bbc.co.uk/archive'],
+  ['getty', 'Getty Images', 'https://www.gettyimages.com/'],
+  ['nasa', 'NASA GIBS', 'https://www.earthdata.nasa.gov/data/tools/gibs'],
+  ['hdx', 'OCHA · Bangladesh boundaries', 'https://data.humdata.org/dataset/cod-ab-bgd'],
+  ['geocode', 'Bangladesh Geocode', 'https://github.com/nuhil/bangladesh-geocode'],
+].map(([id, name, url], i) => ({ id, name, url, enabled: true, mode: i < 3 ? 'api' : 'link' }))

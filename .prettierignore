@@ -1,0 +1,6 @@
+.next
+public
+data/*.json
+package-lock.json
+node_modules
+test-results
