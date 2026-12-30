@@ -2,6 +2,30 @@
 
 **Explore the Past. Experience the Present.** A bilingual digital heritage explorer for Bangladesh. The opening exhibition follows five landscapes. The public catalog works with no accounts or cloud keys.
 
+**Live demo:** https://timelens-phi.vercel.app
+
+## Screenshots
+
+**Hero exhibition**
+
+![Hero exhibition](docs/screenshots/01-hero.png)
+
+**Explore Bangladesh — map explorer**
+
+![Explore Bangladesh](docs/screenshots/02-explore-bangladesh.png)
+
+**Then & now — photographic comparison**
+
+![Then and now](docs/screenshots/03-then-and-now.png)
+
+**Timeline — eras of Bengal**
+
+![Timeline](docs/screenshots/04-timeline.png)
+
+**Satellite time machine — Greater Dhaka**
+
+![Greater Dhaka satellite comparison](docs/screenshots/05-dhaka-satellite.png)
+
 ## Start locally
 
 Use Node.js 24 LTS and npm. From a PowerShell terminal at the project root, run
